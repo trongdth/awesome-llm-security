@@ -53,6 +53,7 @@ _For detailed operation guides and blueprints, see the [Guidelines](guidelines/R
 - [LLM Guard](https://github.com/protectai/llm-guard) - Toolkit for actively protecting LLM interactions in real-time.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - NVIDIA's framework for ensuring safe and controlled conversational AI flows.
 - [ClawMoat](https://github.com/openclaw/clawmoat) - (2026) Host-level security layer for AI Agents preventing unauthorized file access.
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Rust governance runtime with a reference smolagents adapter that authorizes registered tools before execution and verifies signed evidence.
 
 ## Benchmarks & Evaluation
 
