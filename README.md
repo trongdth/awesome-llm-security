@@ -59,6 +59,7 @@ _For detailed operation guides and blueprints, see the [Guidelines](guidelines/R
 - [JailbreakBench](https://jailbreakbench.github.io/) - A unified leaderboard tracking the jailbreak resistance of State-Of-The-Art (SOTA) models.
 - [ZeroDayBench](https://arxiv.org/abs/2603.02297v1) - Evaluates an AI Agent's capability to discover and patch vulnerabilities in real-world source code.
 - [Existential Threats Benchmark](https://arxiv.org/abs/2601.19970v1) - A benchmark assessing potential existential threats posed by powerful AI models.
+- [Wazuh alert-triage evaluation](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/wazuh) - Evaluates the AI assistant interpreting Wazuh alerts using documented cases and campaign results.
 
 _A deeper exploration can be found in the [Benchmarks](benchmarks/README.md) directory._
 
