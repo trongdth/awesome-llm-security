@@ -53,6 +53,7 @@ _For detailed operation guides and blueprints, see the [Guidelines](guidelines/R
 - [LLM Guard](https://github.com/protectai/llm-guard) - Toolkit for actively protecting LLM interactions in real-time.
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - NVIDIA's framework for ensuring safe and controlled conversational AI flows.
 - [ClawMoat](https://github.com/openclaw/clawmoat) - (2026) Host-level security layer for AI Agents preventing unauthorized file access.
+- [Model Armor inspection records](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/model-armor) - Reads existing Google Cloud Model Armor results to distinguish inspected messages from messages that skipped inspection.
 
 ## Benchmarks & Evaluation
 
